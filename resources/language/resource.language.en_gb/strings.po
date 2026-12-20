@@ -524,6 +524,10 @@ msgctxt "#30530"
 msgid "iPlayer: Recommendations"
 msgstr ""
 
+msgctxt "#30531"
+msgid "Watched status markers"
+msgstr ""
+
 msgctxt "#30600"
 msgid "View all episodes"
 msgstr ""
